@@ -1,0 +1,67 @@
+draw-bold-text-with-light-colors = true
+padding = [0]
+working-dir = '{{ env.HOME }}'
+
+[colors]
+
+# Normal
+foreground       = '{{ vars.color_foreground }}'
+background       = '{{ vars.color_background }}'
+black            = '{{ vars.color_grey }}'
+blue             = '{{ vars.color_blue }}'
+cyan             = '{{ vars.color_cyan }}'
+green            = '{{ vars.color_green_light }}'
+magenta          = '{{ vars.color_magenta }}'
+red              = '{{ vars.color_red }}'
+white            = '{{ vars.color_grey_light }}'
+yellow           = '{{ vars.color_yellow }}'
+
+# Dim colors
+dim-black        = '{{ vars.color_background }}'
+dim-blue         = '{{ vars.color_blue }}'
+dim-cyan         = '{{ vars.color_cyan }}'
+dim-foreground   = '{{ vars.color_grey }}'
+dim-green        = '{{ vars.color_green_light }}'
+dim-magenta      = '{{ vars.color_magenta }}'
+dim-red          = '{{ vars.color_red }}'
+dim-white        = '{{ vars.color_grey }}'
+dim-yellow       = '{{ vars.color_yellow }}'
+
+# Light colors
+light-black      = '{{ vars.color_grey_light }}'
+light-blue       = '{{ vars.color_blue }}'
+light-cyan       = '{{ vars.color_cyan }}'
+light-foreground = '{{ vars.color_foreground }}'
+light-green      = '{{ vars.color_green_light }}'
+light-magenta    = '{{ vars.color_magenta }}'
+light-red        = '{{ vars.color_red }}'
+light-white      = '{{ vars.color_grey_light }}'
+light-yellow     = '{{ vars.color_yellow }}'
+
+# Cursor
+cursor           = '{{ vars.color_foreground }}'
+vi-cursor        = '{{ vars.color_foreground }}'
+
+# Selection
+selection-foreground = '{{ vars.color_background }}'
+selection-background = '{{ vars.color_foreground }}'
+
+[fonts]
+family = "{{ vars.mono_font_family}}"
+size = {{ vars.mono_font_size }}
+features = {{ vars.mono_font_features | split(pat=",") }}
+
+[navigation]
+mode = "Plain"
+
+[shell]
+program = "{{ vars.shell_program }}"
+args = {{ vars.shell_args | split(pat=",") }}
+
+[title]
+content = {% raw %} "{{ title || absolute_path || program }}" {% endraw %}
+placeholder = "EMPTY"
+
+[window]
+decorations = "Disabled"
+mode = "Maximized"

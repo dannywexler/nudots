@@ -1,0 +1,7 @@
+[dotfiles]
+"~/.local/share/fonts/*" = { source = "fonts/*", mode = "copy" }
+
+[tools]
+lefthook = "latest"
+node = "latest"
+yt-dlp = "latest"

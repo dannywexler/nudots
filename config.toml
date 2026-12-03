@@ -1,0 +1,63 @@
+[dotfiles]
+"~/.config/**/*.nu" = "config/**/*.nu.tera"
+"~/.config/**/*.toml" = "config/**/*.toml.tera"
+"~/.config/**/*.yml" = "config/**/*.yml.tera"
+"~/.config/git/*" = { source = "config/git/*", mode = "symlink-each" }
+
+dotfiles.default_mode = "template"
+
+[tools]
+"aqua:ouch-org/ouch" = "latest"
+bun = "latest"
+cargo-binstall = "latest"
+fd = "latest"
+fx = "latest"
+lazygit = "latest"
+neovim = "0.11.2"
+nushell = "latest"
+ripgrep = "latest"
+rust = "latest"
+task = "latest"
+yazi = "latest"
+
+[vars]
+
+# DaNight
+color_background = "#12131b"
+# color_blue = "#7aa2f7"
+# color_blue_dark = "#004fc7"
+# color_blue_light = "#0091f8"
+# color_cyan = "#00e5ff"
+# color_foreground = "#ffffff"
+# color_green_dark = "#1abc9c"
+# color_green_light = "#00fa9a"
+# color_grey = "#292e42"
+# color_grey_light = "#b8bdd1"
+# color_magenta = "#c678dd"
+# color_magenta_light = "#ff73bd"
+# color_red = "#e06c75"
+# color_yellow = "#eef06d"
+# color_yellow_dark = "#e0af68"
+
+# Catpuccin Mocha
+# color_background = "#1e1e2e"
+color_blue = "#89b4fa"
+color_blue_dark = "#004fc7"
+color_blue_light = "#89b4fa"
+color_cyan = "#94e2d5"
+color_foreground = "#cdd6f4"
+color_green_dark = "#a6e3a1"
+color_green_light = "#a6e3a1"
+color_grey = "#313244"
+color_grey_light = "#cdd6f4"
+color_magenta = "#f5c2e7"
+color_magenta_light = "#f5c2e7"
+color_red = "#f38ba8"
+color_yellow = "#f9e2af"
+color_yellow_dark = "#f9e2af"
+
+mono_font_family = "CommitMono Nerd Font"
+mono_font_features = "ss01,ss02,ss03,cv01,cv02,cv06"
+mono_font_size = 16
+shell_args = "--config-home,{{ env.HOME }}/.config/nushell"
+shell_program = "nu"
