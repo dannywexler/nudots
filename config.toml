@@ -1,19 +1,21 @@
 [dotfiles]
+"~/.config/**/*.cfg" = "config/**/*.cfg.tera"
 "~/.config/**/*.nu" = "config/**/*.nu.tera"
 "~/.config/**/*.toml" = "config/**/*.toml.tera"
 "~/.config/**/*.yml" = "config/**/*.yml.tera"
-"~/.config/git/*" = { source = "config/git/*", mode = "symlink-each" }
+"~/.config/git/*" = { source = "config/git/*", mode = "symlink" }
 
-dotfiles.default_mode = "template"
+[settings.dotfiles]
+default_mode = "template"
 
 [tools]
 "aqua:ouch-org/ouch" = "latest"
+bob = "latest"
 bun = "latest"
 cargo-binstall = "latest"
 fd = "latest"
 fx = "latest"
 lazygit = "latest"
-neovim = "0.11.2"
 nushell = "latest"
 ripgrep = "latest"
 rust = "latest"
@@ -28,7 +30,7 @@ color_background = "#12131b"
 # color_blue_dark = "#004fc7"
 # color_blue_light = "#0091f8"
 # color_cyan = "#00e5ff"
-# color_foreground = "#ffffff"
+color_foreground = "#ffffff"
 # color_green_dark = "#1abc9c"
 # color_green_light = "#00fa9a"
 # color_grey = "#292e42"
@@ -45,7 +47,7 @@ color_blue = "#89b4fa"
 color_blue_dark = "#004fc7"
 color_blue_light = "#89b4fa"
 color_cyan = "#94e2d5"
-color_foreground = "#cdd6f4"
+# color_foreground = "#cdd6f4"
 color_green_dark = "#a6e3a1"
 color_green_light = "#a6e3a1"
 color_grey = "#313244"

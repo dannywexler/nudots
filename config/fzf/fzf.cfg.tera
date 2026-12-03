@@ -1,0 +1,18 @@
+--border=horizontal
+--color=current-bg:{{ vars.color_blue_dark }}
+--color=gutter:{{ vars.color_background }}
+--color=hl:{{ vars.color_green_light }}
+--color=info:{{ vars.color_cyan }}
+--color=list-fg:#ffffff
+--color=marker:{{ vars.color_cyan }}
+--color=pointer:{{ vars.color_blue_dark }}
+--color=prompt:{{ vars.color_cyan }}
+--cycle
+--height=~20%
+--highlight-line
+--info=inline-right
+--layout=reverse
+--marker=▌
+--prompt=' '
+--scrollbar=▌
+--select-1
