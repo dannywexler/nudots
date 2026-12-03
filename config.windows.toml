@@ -1,2 +1,5 @@
 [tools]
 node = "24"
+
+[vars]
+shell_start_dir = "{{ vars.nn_code }}"

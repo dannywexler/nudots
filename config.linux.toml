@@ -5,3 +5,6 @@
 lefthook = "latest"
 node = "latest"
 yt-dlp = "latest"
+
+[vars]
+shell_start_dir = "{{ env.HOME }}"

@@ -1,5 +1,3 @@
-# vim:ft=gitconfig
-
 [user]
 	name = Danny Wexler
 	email = Danny.Wexler@gdit.com

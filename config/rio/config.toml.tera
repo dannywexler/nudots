@@ -1,6 +1,6 @@
 draw-bold-text-with-light-colors = true
 padding = [0]
-working-dir = '{{ env.HOME }}'
+working-dir = '{{ vars.shell_start_dir }}'
 
 [colors]
 
@@ -43,8 +43,8 @@ cursor           = '{{ vars.color_foreground }}'
 vi-cursor        = '{{ vars.color_foreground }}'
 
 # Selection
-selection-foreground = '{{ vars.color_background }}'
-selection-background = '{{ vars.color_foreground }}'
+selection-foreground = '{{ vars.color_foreground }}'
+selection-background = '{{ vars.color_blue_dark }}'
 
 [fonts]
 family = "{{ vars.mono_font_family}}"

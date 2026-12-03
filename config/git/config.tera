@@ -1,0 +1,14 @@
+[core]
+	autocrlf = input
+
+[credential]
+	helper = store
+
+[init]
+	defaultBranch = main
+
+[includeif "gitdir:{{ env.HOME }}/"]
+	path = personal.cfg
+
+[includeif "gitdir:{{ vars.nn_code }}/"]
+	path = work.cfg
