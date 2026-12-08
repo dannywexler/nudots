@@ -2,9 +2,14 @@
 "~/.local/share/fonts/*" = { source = "fonts/*", mode = "copy" }
 
 [tools]
+cargo-binstall = "latest"
 lefthook = "latest"
 node = "latest"
+rust = "latest"
 yt-dlp = "latest"
 
 [vars]
-shell_start_dir = "{{ env.HOME }}"
+home = "{{ env.HOME }}"
+mise_shims = "{{ vars.home }}/.local/share/mise/shims"
+shell_start_dir = "{{ vars.home }}"
+xdg_cfg = "{{ vars.home }}/.config"

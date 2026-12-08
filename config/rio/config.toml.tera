@@ -55,12 +55,12 @@ features = {{ vars.mono_font_features | split(pat=",") }}
 mode = "Plain"
 
 [shell]
-program = "{{ vars.shell_program }}"
-args = {{ vars.shell_args | split(pat=",") }}
+program = "nu"
+args = []
 
 [title]
 content = {% raw %} "{{ title || absolute_path || program }}" {% endraw %}
-placeholder = "EMPTY"
+placeholder = "Rio"
 
 [window]
 decorations = "Disabled"

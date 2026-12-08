@@ -1,14 +1,27 @@
+[alias]
+    f = fetch
+    s = status -sb
+    u = pull
+
 [core]
-	autocrlf = input
+    autocrlf = input
+    longpaths = true
 
 [credential]
-	helper = store
+    helper = store
 
 [init]
-	defaultBranch = main
+    defaultBranch = main
 
-[includeif "gitdir:{{ env.HOME }}/"]
-	path = personal.cfg
+[pull]
+    ff = only
 
-[includeif "gitdir:{{ vars.nn_code }}/"]
-	path = work.cfg
+[includeif "gitdir/i:~/"]
+    path = personal.cfg
+
+{% if os() == "windows" -%}
+
+[includeif "gitdir/i:{{ vars.nn_code }}/"]
+    path = work.cfg
+
+{%- endif %}

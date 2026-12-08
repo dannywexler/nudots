@@ -1,1 +1,53 @@
+alias g = git
 alias v = nvim
+
+alias u = cd ..
+alias uu = cd ../..
+alias uuu = cd ../../..
+alias uuuu = cd ../../../..
+alias uuuuu = cd ../../../../..
+alias uuuuuu = cd ../../../../../..
+alias uuuuuuu = cd ../../../../../../..
+
+{% if os() == "linux" %}
+
+alias c = cargo
+
+{% endif %}
+
+{%- if os() == "windows" %}
+
+def b [] {
+  mvn clean install -Pdev
+}
+
+def --env c [] {
+  cd {{ vars.nn_code }}
+  print "Choose project"
+  let project = (fd -td --exact-depth 1 | str replace --all "\\" "" | fzf)
+  cd $project
+  print $"Choose '($project)' branch"
+  let branch = (fd -td --exact-depth 1 | str replace --all "\\" "" | fzf)
+  cd $branch
+}
+
+def --env notes [] {
+  cd '{{ env.ONEDRIVE | replace(from="\\", to="/") }}/Documents/nites_notes'
+  nvim
+}
+
+{% for alias in vars.powershell_aliases | split(pat=",") %}
+def --env {{ alias }} [] {
+  let new_cwd = (powershell -WorkingDirectory $env.PWD -Command "{{ alias }};(Get-Location).Path" | split row --regex "\n" | last | str replace --all "\\" "/")
+  cd $'($new_cwd)'
+}
+{% endfor %}
+
+{% for alias in vars.powershell_aliases2 | split(pat=",") %}
+def --wrapped {{ alias }} [...rest] {
+  powershell -WorkingDirectory $env.PWD -Command {{ alias }} ...$rest
+}
+{% endfor %}
+
+{% endif %}
+

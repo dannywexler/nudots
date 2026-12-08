@@ -2,4 +2,11 @@
 node = "24"
 
 [vars]
+home = '{{ env.USERPROFILE | replace(from="\\", to="/") }}'
+nn_code = "C:/nn/shared/code"
+mise_shims = '{{ env.LOCALAPPDATA | replace(from="\\", to="/") }}/mise/shims'
+powershell_aliases = "gba"
+powershell_aliases2 = "bap,gclna,gcln,gbc,gbrm,lov"
 shell_start_dir = "{{ vars.nn_code }}"
+xdg_cfg = '{{ vars.home }}/.config'
+
