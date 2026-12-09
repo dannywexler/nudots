@@ -2,10 +2,9 @@
 "~/.local/share/fonts/*" = { source = "fonts/*", mode = "copy" }
 
 [tools]
-cargo-binstall = "latest"
+"npm:svelte-language-server" = "latest"
 lefthook = "latest"
 node = "latest"
-rust = "latest"
 yt-dlp = "latest"
 
 [vars]

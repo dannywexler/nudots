@@ -1,3 +1,13 @@
+[bootstrap.packages]
+"scoop:extras/postman" = "latest"
+"scoop:extras/powertoys" = "latest"
+"scoop:extras/sumatrapdf" = "latest"
+"scoop:gcc" = "latest"
+"scoop:git" = "latest"
+"scoop:java/openjdk21" = "latest"
+"scoop:maven" = "latest"
+"winget:raphamorim.rio" = "latest"
+
 [tools]
 node = "24"
 
@@ -9,4 +19,3 @@ powershell_aliases = "gba"
 powershell_aliases2 = "bap,gclna,gcln,gbc,gbrm,lov"
 shell_start_dir = "{{ vars.nn_code }}"
 xdg_cfg = '{{ vars.home }}/.config'
-
