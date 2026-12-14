@@ -1,15 +1,15 @@
+[bootstrap.repos]
+"~/.config/nvim" = { url = "https://github.com/dannywexler/neovim.git" }
+
 [dotfiles]
-"~/.config/**/*.cfg" = "config/**/*.cfg.tera"
-"~/.config/**/*.nu" = "config/**/*.nu.tera"
-"~/.config/**/*.toml" = "config/**/*.toml.tera"
-"~/.config/**/*.yml" = "config/**/*.yml.tera"
-"~/.config/git/config" = "config/git/config.tera"
+"~/.config/**/*" = "config/**/*.tera"
 
 [settings.dotfiles]
 default_mode = "template"
 
 [tools]
 "aqua:ouch-org/ouch" = "latest"
+"aqua:gokcehan/lf" = "latest"
 "npm:bash-language-server" = "latest"
 "npm:typescript" = "latest"
 "npm:vscode-langservers-extracted" = "latest"
@@ -73,4 +73,3 @@ color_yellow_dark = "#f9e2af"
 mono_font_family = "CommitMono Nerd Font"
 mono_font_features = "ss01,ss02,ss03,cv01,cv02,cv06"
 mono_font_size = 16
-

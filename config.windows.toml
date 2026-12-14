@@ -1,4 +1,5 @@
 [bootstrap.packages]
+"scoop:extras/notepadplusplus" = "latest"
 "scoop:extras/postman" = "latest"
 "scoop:extras/powertoys" = "latest"
 "scoop:extras/sumatrapdf" = "latest"
