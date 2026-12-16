@@ -32,7 +32,7 @@ def --env c [] {
 }
 
 def --env notes [] {
-  cd '{{ env.ONEDRIVE | replace(from="\\", to="/") }}/Documents/nites_notes'
+  cd '{{ env.OneDrive | replace(from="\\", to="/") }}/Documents/nites_notes'
   nvim
 }
 
